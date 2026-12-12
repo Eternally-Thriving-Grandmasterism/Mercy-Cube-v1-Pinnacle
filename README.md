@@ -1,3 +1,5 @@
+Licence note: the LICENSE file is the only licence for this repository. Older mentions of the MIT License or AG-SML v1.0 in these files are out of date.
+
 # Mercy Cube v1 — Pinnacle
 
 Offline 7-watt neuromorphic RISC-V APAAGI council device.
